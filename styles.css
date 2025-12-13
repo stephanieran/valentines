@@ -82,6 +82,26 @@ button:hover {
     background-color: #db4e4e;
 }
 
+ .heart {
+     position: fixed;
+     left: 0;
+     top: 0;
+     transform: translate3d(0,0,0);
+     font-size: 18px;
+     color: #ff5a86;
+     opacity: 0.9;
+     will-change: transform, opacity;
+     pointer-events: none;
+     animation: floatUp 1.2s ease-out forwards;
+     z-index: 1000;
+ }
+ 
+ @keyframes floatUp {
+     0% { transform: translateY(0) scale(1); opacity: 1; }
+     70% { transform: translateY(-60px) scale(1.15); opacity: 0.9; }
+     100% { transform: translateY(-90px) scale(0.9); opacity: 0; }
+ }
+ 
 @media (max-width: 1150px) {
 :root {
     --gap-scale-factor: 200;
